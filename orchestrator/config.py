@@ -8,7 +8,6 @@ class Settings(BaseSettings):
 
     # Node management
     heartbeat_timeout_sec: int = 15
-    activation_timeout_sec: int = 10
 
     # Generation (whole-model nodes)
     generation_timeout_sec: int = 300  # overall cap per request

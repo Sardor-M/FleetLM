@@ -11,7 +11,7 @@ WebSockets; each node holds a whole model and generates locally.
 
 ```bash
 pip install -e ".[dev]"                          # setup
-pytest -q                                        # 32 tests, no model needed
+pytest -q                                        # 176 tests, no model needed
 ruff check orchestrator node_agent tests         # lint (must pass)
 
 uvicorn orchestrator.main:app --port 8080        # run the orchestrator
@@ -27,7 +27,9 @@ end-to-end check just because a model isn't available.
 Do not break these without an explicit decision recorded in the README:
 
 1. **One node holds one whole model.** No layer sharding, no cross-node
-   activations, no pipeline. This was tried, measured, and removed; see the
+   activations, no pipeline. An early version scaffolded layer sharding, but
+   its engine only returned placeholder values, so it never ran a model and was
+   never measured. It was removed on latency and availability grounds; see the
    README. Do not reintroduce `mode`, layer assignment, or activation
    messages.
 2. **Nodes only make outbound connections.** Nothing may require a node to

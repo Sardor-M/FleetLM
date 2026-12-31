@@ -102,7 +102,7 @@ A node does not run those units one at a time. It works its whole lease at once,
 | Cost per token | Coming soon (expected to measure) |
 | Browser nodes (`/compute`) | Coming soon (expected to test) |
 
-147 tests, no model download and no GPU required. `pytest -q`
+176 tests, no model download and no GPU required. `pytest -q`
 
 ## What's next
 

@@ -20,7 +20,7 @@ firewall changes. Ctrl-C to leave; work in flight is retried elsewhere.
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
-pytest -q                            # 32 tests, no model download needed
+pytest -q                            # 176 tests, no model download needed
 ruff check orchestrator node_agent tests
 ```
 
